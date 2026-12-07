@@ -1,0 +1,458 @@
+[
+  {
+    "k": "01",
+    "i": 1,
+    "n": "MindVersity Digital Solutions",
+    "s": "live",
+    "c": [
+      "web",
+      "ai",
+      "business"
+    ],
+    "d": "mv",
+    "t": [
+      "Web design",
+      "UX/UI",
+      "AI",
+      "Automation",
+      "Multilingual"
+    ],
+    "u": "https://mindversitydigitalsolutions.com",
+    "images": [
+      "assets/images/01-mindversity-digital-solutions-01.webp",
+      "assets/images/01-mindversity-digital-solutions-02.webp",
+      "assets/images/01-mindversity-digital-solutions-03.webp",
+      "assets/images/01-mindversity-digital-solutions-04.webp",
+      "assets/images/01-mindversity-digital-solutions-05.webp",
+      "assets/images/01-mindversity-digital-solutions-06.webp"
+    ]
+  },
+  {
+    "k": "02",
+    "i": 2,
+    "n": "LUMÉA AI",
+    "s": "concept",
+    "c": [
+      "ecom",
+      "ai",
+      "web"
+    ],
+    "d": "lumea",
+    "t": [
+      "E-commerce",
+      "AI",
+      "UX/UI"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/02-lum-a-ai-01.webp",
+      "assets/images/02-lum-a-ai-02.webp",
+      "assets/images/02-lum-a-ai-03.webp",
+      "assets/images/02-lum-a-ai-04.webp",
+      "assets/images/02-lum-a-ai-05.webp"
+    ]
+  },
+  {
+    "k": "03",
+    "i": 3,
+    "n": "Dominican Research",
+    "s": "concept",
+    "c": [
+      "ecom",
+      "web"
+    ],
+    "d": "dr",
+    "t": [
+      "E-commerce",
+      "Research",
+      "Multilingual"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/03-dominican-research-01.webp",
+      "assets/images/03-dominican-research-02.webp",
+      "assets/images/03-dominican-research-03.webp",
+      "assets/images/03-dominican-research-04.webp",
+      "assets/images/03-dominican-research-05.webp"
+    ]
+  },
+  {
+    "k": "04",
+    "i": 4,
+    "n": "HelloLash",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "beauty",
+    "t": [
+      "Beauty",
+      "Education",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/04-hellolash-01.webp",
+      "assets/images/04-hellolash-02.webp",
+      "assets/images/04-hellolash-03.webp",
+      "assets/images/04-hellolash-04.webp",
+      "assets/images/04-hellolash-05.webp",
+      "assets/images/04-hellolash-06.webp"
+    ]
+  },
+  {
+    "k": "05",
+    "i": 5,
+    "n": "Raceli",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "food",
+    "t": [
+      "Restaurant",
+      "Local business",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/05-raceli-01.webp",
+      "assets/images/05-raceli-02.webp",
+      "assets/images/05-raceli-03.webp",
+      "assets/images/05-raceli-04.webp",
+      "assets/images/05-raceli-05.webp",
+      "assets/images/05-raceli-06.webp"
+    ]
+  },
+  {
+    "k": "06",
+    "i": 6,
+    "n": "Fresh Up Barber Shop",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "local",
+    "t": [
+      "Barbershop",
+      "Local business",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/06-fresh-up-barber-shop-01.webp",
+      "assets/images/06-fresh-up-barber-shop-02.webp",
+      "assets/images/06-fresh-up-barber-shop-03.webp",
+      "assets/images/06-fresh-up-barber-shop-04.webp",
+      "assets/images/06-fresh-up-barber-shop-05.webp",
+      "assets/images/06-fresh-up-barber-shop-06.webp"
+    ]
+  },
+  {
+    "k": "07",
+    "i": 7,
+    "n": "IronPeak Fitness",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "local",
+    "t": [
+      "Fitness",
+      "Local business",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/07-ironpeak-fitness-01.webp",
+      "assets/images/07-ironpeak-fitness-02.webp",
+      "assets/images/07-ironpeak-fitness-03.webp",
+      "assets/images/07-ironpeak-fitness-04.webp",
+      "assets/images/07-ironpeak-fitness-05.webp",
+      "assets/images/07-ironpeak-fitness-06.webp"
+    ]
+  },
+  {
+    "k": "08",
+    "i": 8,
+    "n": "Modelos Barber",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "local",
+    "t": [
+      "Barbershop",
+      "Local business",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/08-modelos-barber-01.webp",
+      "assets/images/08-modelos-barber-02.webp",
+      "assets/images/08-modelos-barber-03.webp",
+      "assets/images/08-modelos-barber-04.webp",
+      "assets/images/08-modelos-barber-05.webp",
+      "assets/images/08-modelos-barber-06.webp"
+    ]
+  },
+  {
+    "k": "09",
+    "i": 9,
+    "n": "Ricon Restaurant",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "food",
+    "t": [
+      "Restaurant",
+      "Local business",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/09-ricon-restaurant-01.webp",
+      "assets/images/09-ricon-restaurant-02.webp",
+      "assets/images/09-ricon-restaurant-03.webp",
+      "assets/images/09-ricon-restaurant-04.webp",
+      "assets/images/09-ricon-restaurant-05.webp",
+      "assets/images/09-ricon-restaurant-06.webp"
+    ]
+  },
+  {
+    "k": "11",
+    "i": 10,
+    "n": "Atelier Lumière",
+    "s": "concept",
+    "c": [
+      "web"
+    ],
+    "d": "gen",
+    "t": [
+      "Web design",
+      "Portfolio",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/10-atelier-lumi-re-01.webp",
+      "assets/images/10-atelier-lumi-re-02.webp",
+      "assets/images/10-atelier-lumi-re-03.webp",
+      "assets/images/10-atelier-lumi-re-04.webp",
+      "assets/images/10-atelier-lumi-re-05.webp"
+    ]
+  },
+  {
+    "k": "12",
+    "i": 11,
+    "n": "Mag’s Cozy Café",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "food",
+    "t": [
+      "Café",
+      "Local business",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/11-mag-s-cozy-caf-01.webp",
+      "assets/images/11-mag-s-cozy-caf-02.webp",
+      "assets/images/11-mag-s-cozy-caf-03.webp",
+      "assets/images/11-mag-s-cozy-caf-04.webp",
+      "assets/images/11-mag-s-cozy-caf-05.webp"
+    ]
+  },
+  {
+    "k": "13",
+    "i": 12,
+    "n": "Melanin & Clouds",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "gen",
+    "t": [
+      "Web design",
+      "Services",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/12-melanin-clouds-01.webp",
+      "assets/images/12-melanin-clouds-02.webp",
+      "assets/images/12-melanin-clouds-03.webp",
+      "assets/images/12-melanin-clouds-04.webp",
+      "assets/images/12-melanin-clouds-05.webp"
+    ]
+  },
+  {
+    "k": "14",
+    "i": 13,
+    "n": "Morange Bakery & Café",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "food",
+    "t": [
+      "Bakery",
+      "Local business",
+      "UX"
+    ],
+    "u": null,
+    "images": [
+      "assets/images/13-morange-bakery-caf-01.webp",
+      "assets/images/13-morange-bakery-caf-02.webp",
+      "assets/images/13-morange-bakery-caf-03.webp",
+      "assets/images/13-morange-bakery-caf-04.webp",
+      "assets/images/13-morange-bakery-caf-05.webp"
+    ]
+  },
+  {
+    "k": "cafe",
+    "i": 14,
+    "n": "Café Caña & Crema",
+    "s": "concept",
+    "c": [
+      "web",
+      "ecom",
+      "business"
+    ],
+    "d": "cafe",
+    "t": [
+      "Café",
+      "Ordering flow",
+      "Bilingual"
+    ],
+    "u": "https://claude.ai/artifact/7Fmq1iyNdgBHH36dwuS6TZ",
+    "images": [
+      "assets/images/14-caf-ca-a-crema-01.webp",
+      "assets/images/14-caf-ca-a-crema-02.webp",
+      "assets/images/14-caf-ca-a-crema-03.webp"
+    ]
+  },
+  {
+    "k": "radio",
+    "i": 15,
+    "n": "The Radio & Family Archive",
+    "s": "concept",
+    "c": [
+      "web"
+    ],
+    "d": "radio",
+    "t": [
+      "Archive",
+      "Editorial",
+      "Content design"
+    ],
+    "u": "https://claude.ai/artifact/1RRT7bZ8SPHya9aSTA62P6",
+    "images": [
+      "assets/images/15-the-radio-family-archive-01.webp",
+      "assets/images/15-the-radio-family-archive-02.webp",
+      "assets/images/15-the-radio-family-archive-03.webp"
+    ]
+  },
+  {
+    "k": "tpl",
+    "i": 16,
+    "n": "Website Template Showcase",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "tpl",
+    "t": [
+      "Templates",
+      "Interaction",
+      "Web design"
+    ],
+    "u": "https://claude.ai/artifact/YGw9wwHoQt8dDgrQvfyU8r",
+    "images": [
+      "assets/images/16-website-template-showcase-01.webp",
+      "assets/images/16-website-template-showcase-02.webp",
+      "assets/images/16-website-template-showcase-03.webp"
+    ]
+  },
+  {
+    "k": "ty",
+    "i": 17,
+    "n": "Taylor’s Bakery",
+    "s": "concept",
+    "c": [
+      "web",
+      "ecom",
+      "business"
+    ],
+    "d": "bak",
+    "t": [
+      "Bakery",
+      "Ordering",
+      "Bilingual"
+    ],
+    "u": "https://claude.ai/artifact/MheSn8VcDxq7rxvCFLv4S9",
+    "images": [
+      "assets/images/17-taylor-s-bakery-01.webp",
+      "assets/images/17-taylor-s-bakery-02.webp",
+      "assets/images/17-taylor-s-bakery-03.webp"
+    ]
+  },
+  {
+    "k": "nx",
+    "i": 18,
+    "n": "Nexus Sports Academy",
+    "s": "concept",
+    "c": [
+      "web",
+      "ecom",
+      "business"
+    ],
+    "d": "nexus",
+    "t": [
+      "Sports",
+      "Programs & membership",
+      "Bilingual"
+    ],
+    "u": "https://claude.ai/artifact/YZDHPMxE3VgBykHAFNjzyN",
+    "images": [
+      "assets/images/18-nexus-sports-academy-01.webp",
+      "assets/images/18-nexus-sports-academy-02.webp",
+      "assets/images/18-nexus-sports-academy-03.webp"
+    ]
+  },
+  {
+    "k": "mt",
+    "i": 19,
+    "n": "Mindversity Templates",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "mtpl",
+    "t": [
+      "Templates",
+      "Interaction",
+      "Multi-industry"
+    ],
+    "u": "https://claude.ai/artifact/Fc8V5kBkBBy5BYjv8CMLQE",
+    "images": [
+      "assets/images/19-mindversity-templates-01.webp",
+      "assets/images/19-mindversity-templates-02.webp",
+      "assets/images/19-mindversity-templates-03.webp"
+    ]
+  }
+]
