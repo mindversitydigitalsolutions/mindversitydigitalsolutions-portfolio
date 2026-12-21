@@ -250,32 +250,8 @@
     ]
   },
   {
-    "k": "12",
-    "i": 11,
-    "n": "Mag’s Cozy Café",
-    "s": "concept",
-    "c": [
-      "web",
-      "business"
-    ],
-    "d": "food",
-    "t": [
-      "Café",
-      "Local business",
-      "UX"
-    ],
-    "u": null,
-    "images": [
-      "assets/images/11-mag-s-cozy-caf-01.webp",
-      "assets/images/11-mag-s-cozy-caf-02.webp",
-      "assets/images/11-mag-s-cozy-caf-03.webp",
-      "assets/images/11-mag-s-cozy-caf-04.webp",
-      "assets/images/11-mag-s-cozy-caf-05.webp"
-    ]
-  },
-  {
     "k": "13",
-    "i": 12,
+    "i": 11,
     "n": "Melanin & Clouds",
     "s": "concept",
     "c": [
@@ -299,7 +275,7 @@
   },
   {
     "k": "14",
-    "i": 13,
+    "i": 12,
     "n": "Morange Bakery & Café",
     "s": "concept",
     "c": [
@@ -322,6 +298,31 @@
     ]
   },
   {
+    "k": "12",
+    "i": 13,
+    "n": "Mag’s Cozy Café",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "mags",
+    "t": [
+      "Café",
+      "Ordering flow",
+      "Bilingual"
+    ],
+    "u": "/projects/mags-cozy-cafe/",
+    "images": [
+      "assets/images/11-mag-s-cozy-caf-01.webp",
+      "assets/images/11-mag-s-cozy-caf-02.webp",
+      "assets/images/11-mag-s-cozy-caf-03.webp",
+      "assets/images/11-mag-s-cozy-caf-04.webp",
+      "assets/images/11-mag-s-cozy-caf-05.webp"
+    ],
+    "standalone": "mags-cozy-cafe"
+  },
+  {
     "k": "cafe",
     "i": 14,
     "n": "Café Caña & Crema",
@@ -337,12 +338,13 @@
       "Ordering flow",
       "Bilingual"
     ],
-    "u": "https://claude.ai/artifact/7Fmq1iyNdgBHH36dwuS6TZ",
+    "u": "/projects/cana-crema/",
     "images": [
       "assets/images/14-caf-ca-a-crema-01.webp",
       "assets/images/14-caf-ca-a-crema-02.webp",
       "assets/images/14-caf-ca-a-crema-03.webp"
-    ]
+    ],
+    "standalone": "cana-crema"
   },
   {
     "k": "radio",
@@ -426,7 +428,8 @@
       "Programs & membership",
       "Bilingual"
     ],
-    "u": "https://claude.ai/artifact/YZDHPMxE3VgBykHAFNjzyN",
+    "u": "/projects/nexus-sports-academy/",
+    "standalone": "nexus-sports-academy",
     "images": [
       "assets/images/18-nexus-sports-academy-01.webp",
       "assets/images/18-nexus-sports-academy-02.webp",
@@ -454,5 +457,44 @@
       "assets/images/19-mindversity-templates-02.webp",
       "assets/images/19-mindversity-templates-03.webp"
     ]
+  },
+  {
+    "k": "powerhouse",
+    "n": "Powerhouse Fitness",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "powerhouse",
+    "t": [
+      "Fitness",
+      "Training",
+      "Membership",
+      "Bilingual"
+    ],
+    "u": "/projects/powerhouse-fitness/",
+    "images": [],
+    "i": 20,
+    "standalone": "powerhouse-fitness"
+  },
+  {
+    "k": "zenith",
+    "i": 21,
+    "n": "Zenith Yoga Studio",
+    "s": "concept",
+    "c": [
+      "web",
+      "business"
+    ],
+    "d": "zenith",
+    "t": [
+      "Yoga",
+      "Class schedule",
+      "Bilingual"
+    ],
+    "u": "/projects/zenith-yoga-studio/",
+    "standalone": "zenith-yoga-studio",
+    "images": []
   }
 ]

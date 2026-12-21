@@ -56,7 +56,10 @@
       "radio": "A personal archive concept presenting restored vintage radios, stories and a private family section in an editorial, collection-led layout.",
       "bak": "A bakery website concept about product presentation, a browsable menu with cart, bilingual content and custom-order inquiries.",
       "nexus": "A sports academy website concept covering programs, training guides, tournaments, merchandise and membership, with a bilingual interface.",
-      "mtpl": "A suite of 30 industry website templates across fitness, beauty, dining, e-commerce and real estate, browsable in arc, horizon and grid views with live-preview actions."
+      "mtpl": "A suite of 30 industry website templates across fitness, beauty, dining, e-commerce and real estate, browsable in arc, horizon and grid views with live-preview actions.",
+      "mags": "A bilingual café website concept with a browsable menu and an ordering flow.",
+      "powerhouse": "A bilingual gym website concept with training programs, coach profiles and membership plans.",
+      "zenith": "A bilingual yoga studio website concept with class information and an interactive schedule."
     },
     "cn": "This is a concept created to demonstrate design, UX and front-end thinking. It is not a real client project, and it shows no results, reviews or metrics.",
     "cm": "Live business of Mag Luckens Jean Louis. Screens show the designed experience; no business results are claimed.",
@@ -180,7 +183,8 @@
     "ok": "Your email app should open with your message. Nothing has been sent from this site yet.",
     "wam": "Hello Mag, I’m interested in discussing a website or digital project. I’d like to tell you more about what I’m building.",
     "fr": "Web Developer • Digital Experience Designer • AI-Assisted Digital Solutions Specialist",
-    "close": "Close"
+    "close": "Close",
+    "explore": "Explore website →"
   },
   "es": {
     "name": "Mag Luckens Jean Louis",
@@ -239,7 +243,10 @@
       "radio": "Concepto de archivo personal con radios antiguas restauradas, historias y una sección familiar privada, en un diseño editorial centrado en la colección.",
       "bak": "Concepto de sitio para una panadería: presentación de productos, menú navegable con carrito, contenido bilingüe y pedidos personalizados.",
       "nexus": "Concepto de sitio para una academia deportiva: programas, guías de entrenamiento, torneos, mercancía y membresía, con interfaz bilingüe.",
-      "mtpl": "Un conjunto de 30 plantillas web por industria (fitness, belleza, gastronomía, e-commerce e inmobiliaria), que se exploran en vistas de arco, horizonte y cuadrícula con vista previa en vivo."
+      "mtpl": "Un conjunto de 30 plantillas web por industria (fitness, belleza, gastronomía, e-commerce e inmobiliaria), que se exploran en vistas de arco, horizonte y cuadrícula con vista previa en vivo.",
+      "mags": "Concepto de sitio bilingüe para un café, con menú y flujo de pedido.",
+      "powerhouse": "Concepto de sitio bilingüe para un gimnasio, con programas de entrenamiento, perfiles de entrenadores y planes de membresía.",
+      "zenith": "Concepto de sitio bilingüe para un estudio de yoga, con información sobre las clases y un horario interactivo."
     },
     "cn": "Este es un concepto creado para demostrar diseño, UX y desarrollo front-end. No es un proyecto de un cliente real y no muestra resultados, reseñas ni métricas.",
     "cm": "Negocio activo de Mag Luckens Jean Louis. Las pantallas muestran la experiencia diseñada; no se afirman resultados comerciales.",
@@ -363,7 +370,8 @@
     "ok": "Tu app de correo debería abrirse con tu mensaje. Este sitio aún no ha enviado nada.",
     "wam": "Hola Mag, me interesa hablar sobre un sitio web o proyecto digital. Quisiera contarte más sobre lo que estoy construyendo.",
     "fr": "Desarrollador web • Diseñador de experiencias digitales • Especialista en soluciones digitales asistidas por IA",
-    "close": "Cerrar"
+    "close": "Cerrar",
+    "explore": "Explorar sitio →"
   },
   "fr": {
     "name": "Mag Luckens Jean Louis",
@@ -422,7 +430,10 @@
       "radio": "Concept d’archive personnelle présentant des radios anciennes restaurées, des récits et un espace familial privé, dans une mise en page éditoriale centrée sur la collection.",
       "bak": "Concept de site pour une boulangerie : présentation des produits, menu navigable avec panier, contenu bilingue et demandes sur mesure.",
       "nexus": "Concept de site pour une académie sportive : programmes, guides d’entraînement, tournois, boutique et adhésion, avec une interface bilingue.",
-      "mtpl": "Une collection de 30 modèles de sites par secteur (fitness, beauté, restauration, e-commerce, immobilier), à parcourir en vues arc, horizon et grille avec aperçu en direct."
+      "mtpl": "Une collection de 30 modèles de sites par secteur (fitness, beauté, restauration, e-commerce, immobilier), à parcourir en vues arc, horizon et grille avec aperçu en direct.",
+      "mags": "Concept de site bilingue pour un café, avec un menu à parcourir et un parcours de commande.",
+      "powerhouse": "Concept de site bilingue pour une salle de sport, avec programmes d’entraînement, profils de coachs et formules d’abonnement.",
+      "zenith": "Concept de site bilingue pour un studio de yoga, avec des informations sur les cours et un planning interactif."
     },
     "cn": "Ce concept a été créé pour démontrer le design, l’UX et le développement front-end. Ce n’est pas un projet client réel et il n’affiche ni résultats, ni avis, ni métriques.",
     "cm": "Activité réelle de Mag Luckens Jean Louis. Les écrans montrent l’expérience conçue ; aucun résultat commercial n’est revendiqué.",
@@ -546,7 +557,8 @@
     "ok": "Votre application de messagerie devrait s’ouvrir avec votre message. Rien n’a encore été envoyé depuis ce site.",
     "wam": "Bonjour Mag, je souhaite discuter d’un site web ou d’un projet numérique. J’aimerais vous en dire plus sur ce que je construis.",
     "fr": "Développeur web • Designer d’expériences numériques • Spécialiste en solutions numériques assistées par l’IA",
-    "close": "Fermer"
+    "close": "Fermer",
+    "explore": "Explorer le site →"
   },
   "cre": {
     "name": "Mag Luckens Jean Louis",
@@ -605,7 +617,10 @@
       "radio": "Yon konsèp achiv pèsonèl ki prezante ansyen radyo restore, istwa ak yon seksyon prive pou fanmi, nan yon layout editoryal ki mete koleksyon an devan.",
       "bak": "Yon konsèp sit pou yon boulanje: prezantasyon pwodwi, meni ou ka navige ak panye, kontni bilingwal ak demann kòmand espesyal.",
       "nexus": "Yon konsèp sit pou yon akademi espò: pwogram, gid antrenman, tounwa, machandiz ak manm, ak yon entèfas bilingwal.",
-      "mtpl": "Yon seri 30 modèl sit wèb pou diferan sektè (fitnès, bote, restoran, e-commerce, imobilye), ou ka eksplore an vi awondi, orizon ak griy ak apèsi an dirèk."
+      "mtpl": "Yon seri 30 modèl sit wèb pou diferan sektè (fitnès, bote, restoran, e-commerce, imobilye), ou ka eksplore an vi awondi, orizon ak griy ak apèsi an dirèk.",
+      "mags": "Konsèp sit bileng pou yon kafe, ak yon meni pou gade ak yon fason pou pase kòmann.",
+      "powerhouse": "Konsèp sit bileng pou yon jimnazyòm, ak pwogram antrènman, pwofil antrenè ak plan abònman.",
+      "zenith": "Konsèp sit bileng pou yon estidyo yoga, ak enfòmasyon sou kou yo ak yon orè entèaktif."
     },
     "cn": "Sa a se yon konsèp mwen kreye pou montre dezayn, UX ak devlopman front-end. Se pa yon pwojè pou yon vrè kliyan, epi li pa montre rezilta, komantè oswa estatistik.",
     "cm": "Biznis aktif Mag Luckens Jean Louis. Ekran yo montre eksperyans ki te dezayne a; nou pa deklare okenn rezilta biznis.",
@@ -729,6 +744,7 @@
     "ok": "Aplikasyon imèl ou a ta dwe louvri ak mesaj ou a. Anyen poko voye depi sit sa a.",
     "wam": "Bonjou Mag, mwen enterese pale sou yon sit wèb oswa yon pwojè dijital. Mwen ta renmen di w plis sou sa m ap bati.",
     "fr": "Devlopè wèb • Dezayne egzperyans dijital • Espesyalis solisyon dijital ak èd AI",
-    "close": "Fèmen"
+    "close": "Fèmen",
+    "explore": "Eksplore sit la →"
   }
 }
