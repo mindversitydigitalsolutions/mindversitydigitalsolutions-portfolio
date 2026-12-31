@@ -496,5 +496,25 @@
     "u": "/projects/zenith-yoga-studio/",
     "standalone": "zenith-yoga-studio",
     "images": []
+  },
+  {
+    "k": "sakura",
+    "i": 22,
+    "n": "Sakura Sushi Bar",
+    "s": "concept",
+    "c": [
+      "web",
+      "ecom",
+      "business"
+    ],
+    "d": "sakura",
+    "t": [
+      "Restaurant",
+      "Ordering flow",
+      "Bilingual"
+    ],
+    "u": "/projects/sakura-sushi-bar/",
+    "standalone": "sakura-sushi-bar",
+    "images": []
   }
 ]
